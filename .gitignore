@@ -1,0 +1,14 @@
+# KiCad temporary / local files
+*.lck
+*-backups/
+.history/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*.bak
+
+# build scratch
+.build-tmp/
+
+# Vendor datasheet (preliminary, not ours to redistribute)
+datasheet/

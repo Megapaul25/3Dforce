@@ -1,0 +1,59 @@
+name: KiCad outputs
+
+# Builds fab/ (JLCPCB gerbers zip, BOM, CPL) and export/ (3D renders, STEP,
+# schematic + layout PDFs) with scripts/build-outputs.sh.
+# On main the folders are committed back to the repo; every run also uploads them as an artifact.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['fab/**', 'export/**', '**.md']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kicad-outputs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  outputs:
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:10.0.8
+      options: --user root
+    steps:
+      - name: Install tools
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends git zip xvfb xauth python3 >/dev/null
+
+      - uses: actions/checkout@v4
+
+      - name: Build outputs
+        env:
+          HOME: /root
+        run: scripts/build-outputs.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kicad-outputs-${{ github.sha }}
+          path: |
+            fab/
+            export/
+
+      - name: Commit fab/ and export/
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fab export
+          if git diff --cached --quiet; then
+            echo "Outputs unchanged"
+          else
+            git commit -m "Update fab/ and export/ outputs [skip ci]"
+            git push
+          fi
