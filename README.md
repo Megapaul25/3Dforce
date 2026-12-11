@@ -49,6 +49,23 @@ Designators are made unique per copy (`R1_0`, `R1_1`, ...) for the panel BOM/CPL
 original names. For a JLCPCB order of the panel, upload `fab/3dforcesensor-panel-gerbers.zip` with
 *Panel by Customer*, then `fab/3dforcesensor-panel-bom.csv` and `fab/3dforcesensor-panel-cpl.csv`.
 
+### Ordering at JLCPCB: ready
+
+`fab/3dforcesensor-panel-gerbers.zip` is ready to upload as is. Order settings:
+
+| Setting | Value |
+|---|---|
+| Layers / thickness | 2 / 1.6 mm |
+| Dimensions | 82.3 × 90 mm (filled in from the gerbers) |
+| Different designs | 2 (single + quad board) |
+| Delivery format | Panel by Customer (rails, fiducials, tooling holes and mouse bites are in the gerbers) |
+| Remove order number | Specify a location (`JLCJLCJLCJLC` on the bottom rail) |
+| Smallest features | 0.2 mm tracks, 0.3 mm vias, 0.5 mm NPTH (mouse bites) |
+
+PCBA: upload `fab/3dforcesensor-panel-bom.csv` and `fab/3dforcesensor-panel-cpl.csv`. The passives are 0402 JLC
+parts with LCSC numbers (C1525 100nF, C25741 100K, C11702 1K, all *Basic*). The MLX90900 has no LCSC part: supply it
+(consigned parts) or source it through JLC global sourcing. Check the rotations in JLC's placement preview.
+
 The panel is a generated file: rerun the script after changing `3dforcesensor.kicad_pcb`, and commit `panel/`.
 
 ```sh
