@@ -4521,6 +4521,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 82.042 181.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 83.82 181.61 0)
 			(hide yes)
@@ -4593,6 +4604,17 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 132.842 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 132.842 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -4790,6 +4812,17 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 132.842 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 132.842 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -5052,7 +5085,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "910R"
+		(property "Value" "1K"
 			(at 33.02 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5064,6 +5097,17 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 28.702 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 28.702 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -5223,6 +5267,17 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 216.8652 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 216.8652 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5523,7 +5578,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "910R"
+		(property "Value" "1K"
 			(at 120.65 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5535,6 +5590,17 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 116.332 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 116.332 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -5703,6 +5769,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 117.8052 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 116.84 161.29 0)
 			(hide yes)
@@ -5785,6 +5862,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 82.042 151.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 83.82 151.13 0)
 			(hide yes)
@@ -5857,6 +5945,17 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 132.842 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 132.842 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -6365,7 +6464,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "910R"
+		(property "Value" "1K"
 			(at 133.35 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6377,6 +6476,17 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 129.032 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 129.032 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -6526,7 +6636,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "910R"
+		(property "Value" "1K"
 			(at 20.32 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6538,6 +6648,17 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 16.002 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 16.002 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -6786,6 +6907,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 82.042 171.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 83.82 171.45 0)
 			(hide yes)
@@ -6936,6 +7068,17 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 132.842 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 132.842 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -7183,6 +7326,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 218.1352 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 217.17 30.48 0)
 			(hide yes)
@@ -7254,6 +7408,17 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 154.6352 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 154.6352 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7581,6 +7746,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 82.042 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 83.82 161.29 0)
 			(hide yes)
@@ -7652,6 +7828,17 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 153.3652 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 153.3652 85.09 0)
 			(hide yes)
 			(show_name no)

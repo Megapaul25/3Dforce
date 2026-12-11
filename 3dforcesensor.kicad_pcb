@@ -405,6 +405,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6bd1664-3463-4e60-b2da-9440ed28f308")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -558,6 +569,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "54ce3c1a-fa78-4b4c-84d6-35b81e9147de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6bcfeceb-0f6e-49c7-9d66-b31a067fb38a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1433,6 +1455,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d53f1fa-9394-41e3-bf4a-e5b84a84afe0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1942,6 +1975,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0d4fe6f5-d30c-4b99-b947-b963871c31d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cc6e78d-7717-4379-b7ff-f3ff848c50f9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2462,6 +2506,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42d506cb-b758-4587-9975-4adb596c3d88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -2877,7 +2932,7 @@
 				)
 			)
 		)
-		(property "Value" "910R"
+		(property "Value" "1K"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "7a30d204-2ca4-42e8-9389-c6d228ce1ec3")
@@ -2893,6 +2948,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "52820475-c20c-47b8-aafe-a5bc00097192")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5209c054-b17a-473d-bfe8-aa3277391313")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3058,6 +3124,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b5a83e6-4c91-41ed-8402-7377f805be53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -3210,6 +3287,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5940430e-1ac7-4ce8-ad4a-9230f58fb53e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ac18abe-ce63-4a89-9fd0-1b96e4af7286")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3375,6 +3463,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "945af77e-e73d-4f99-9a94-a0b976f3e658")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -3528,6 +3627,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2e0984c-6397-4352-88a3-fce1baf34002")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca73941a-591f-440e-bf95-4b0767188f8f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3693,6 +3803,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8edb27b7-b9d6-4ef9-885a-aeedf171e7fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -3829,7 +3950,7 @@
 				)
 			)
 		)
-		(property "Value" "910R"
+		(property "Value" "1K"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "79a37c32-4d9b-40a7-850c-06cabc899679")
@@ -3845,6 +3966,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b5afbf2b-dcbe-4d2f-bad4-b3cc57ac7a81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc728484-fde5-45ae-bc2d-0dc7d892d3b7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4287,6 +4419,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bab9bf82-a0b6-43fe-9ddd-df8b25c9cab2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -4415,6 +4558,7 @@
 		(property "Reference" "R6"
 			(at 1.8 0.1 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2f1f31c8-1501-41a0-b7db-1b0060d44185")
 			(effects
 				(font
@@ -4423,7 +4567,7 @@
 				)
 			)
 		)
-		(property "Value" "910R"
+		(property "Value" "1K"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "94471f46-dc1d-494c-ac67-bba470ea46f2")
@@ -4439,6 +4583,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7ce8aa43-e276-4492-9f18-e5fc3818d5a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aacc0090-a36b-4569-91d3-1042c8ac7b9a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4573,6 +4728,7 @@
 		(property "Reference" "U1"
 			(at 4 2.3 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2f903fee-89f0-4eb8-9dc5-7ea85ee93bf5")
 			(effects
 				(font
@@ -4936,7 +5092,7 @@
 				)
 			)
 		)
-		(property "Value" "910R"
+		(property "Value" "1K"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "64794c7a-b582-412a-b24c-74ad2d359393")
@@ -4952,6 +5108,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "744a781e-424a-42ca-b9f3-d117dce0505d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d0a401a-5e89-4157-82fe-79b5087e7380")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5116,6 +5283,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51c059dc-8c68-4172-802b-6218376124da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -5269,6 +5447,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "19d326cb-d2cd-4abf-816d-39574e9cb5d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6b99e42-777d-45dd-97cd-5d073f789a09")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6116,8 +6305,8 @@
 		(uuid "b4ba8e7d-b401-45dd-9e47-342f5715f859")
 	)
 	(gr_line
-		(start 134.925 130.85)
-		(end 134.925 131.6)
+		(start 134.5 130.85)
+		(end 134.5 131.6)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -6126,8 +6315,8 @@
 		(uuid "f426516f-02c5-42ea-bbff-f07252d6b34a")
 	)
 	(gr_line
-		(start 135.525 131.25)
-		(end 134.925 130.85)
+		(start 135.099268 131.25)
+		(end 134.499268 130.85)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -6136,8 +6325,8 @@
 		(uuid "1b8140cf-a1b1-4d8a-ad68-0a823519fe4d")
 	)
 	(gr_line
-		(start 135.525 131.25)
-		(end 134.925 131.6)
+		(start 135.099268 131.25)
+		(end 134.499268 131.6)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -6168,7 +6357,7 @@
 		(uuid "89ad16b0-615e-4e2c-9ea8-e0e924c5ee38")
 	)
 	(gr_text "X"
-		(at 135.4 131.9 0)
+		(at 134.974268 131.9 0)
 		(layer "F.SilkS")
 		(uuid "45df326d-0749-45cc-b3ff-267cd00fbc0b")
 		(effects
@@ -6180,9 +6369,9 @@
 		)
 	)
 	(gr_text_box "github.com/Mega\npaul25/3Dforce"
-		(start 130.3 123.35)
-		(end 136.525732 138.95011)
-		(margins 1.0025 1.0025 1.0025 1.0025)
+		(start 130.676768 124.1525)
+		(end 134.1 137.75)
+		(margins 0.2 0.2 0.2 0.2)
 		(angle 90)
 		(layer "B.SilkS")
 		(uuid "43034d78-5966-4d2c-97df-c868f5dc4950")
@@ -6193,7 +6382,7 @@
 			)
 			(justify left top mirror)
 		)
-		(border yes)
+		(border no)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -6201,18 +6390,19 @@
 		(knockout no)
 	)
 	(gr_text_box "github.com/Mega\npaul25/3Dforce"
-		(start 150.187134 88.199945)
-		(end 156.412866 103.800055)
-		(margins 1.0025 1.0025 1.0025 1.0025)
+		(start 150.95 89.6)
+		(end 153.35 99.4)
+		(margins 0.1 0.1 0.1 0.1)
 		(angle 90)
 		(layer "B.SilkS")
 		(uuid "0232b634-f55b-46bd-9f86-4d61ab7ad761")
 		(effects
 			(font
-				(size 0.8 0.8)
+				(size 0.8 0.7)
 				(thickness 0.1)
+				(line_spacing 0.85)
 			)
-			(justify left top mirror)
+			(justify top mirror)
 		)
 		(border no)
 		(stroke
@@ -8482,6 +8672,54 @@
 		(uuid "76a8becf-cd84-4f02-a9d3-d0319c2915c0")
 	)
 	(segment
+		(start 145.2 93.9)
+		(end 145.2 92.82)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(JP2-B)")
+		(uuid "70b67fec-1eb0-44f5-b732-30c24272cbdc")
+	)
+	(segment
+		(start 144.92 93.1)
+		(end 145.2 92.82)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(JP2-B)")
+		(uuid "a5794085-dfe7-430b-950c-f1711294dfea")
+	)
+	(segment
+		(start 143.5 93.1)
+		(end 144.92 93.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(JP2-B)")
+		(uuid "e5acaa92-c3d5-4968-8aed-80c0f706f417")
+	)
+	(segment
+		(start 143.5 95.8)
+		(end 144.9 95.8)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(JP3-B)")
+		(uuid "2b1b6406-169f-48f1-b8a8-841e12adbf4e")
+	)
+	(segment
+		(start 145.2 94.92)
+		(end 145.2 96.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(JP3-B)")
+		(uuid "62856a8e-0bab-4feb-87e3-798ec7c2dcc7")
+	)
+	(segment
+		(start 144.9 95.8)
+		(end 145.2 96.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(JP3-B)")
+		(uuid "835ad019-da7a-4615-aa4d-ad9ca32e2afc")
+	)
+	(segment
 		(start 149.2 98.808083)
 		(end 149.188214 98.796297)
 		(width 0.2)
@@ -8794,30 +9032,6 @@
 		(uuid "efc664e3-efa3-4870-a566-7d9ffa536f97")
 	)
 	(segment
-		(start 145.2 93.9)
-		(end 145.2 92.82)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(JP2-B)")
-		(uuid "70b67fec-1eb0-44f5-b732-30c24272cbdc")
-	)
-	(segment
-		(start 144.92 93.1)
-		(end 145.2 92.82)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(JP2-B)")
-		(uuid "a5794085-dfe7-430b-950c-f1711294dfea")
-	)
-	(segment
-		(start 143.5 93.1)
-		(end 144.92 93.1)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(JP2-B)")
-		(uuid "e5acaa92-c3d5-4968-8aed-80c0f706f417")
-	)
-	(segment
 		(start 150.71 99.1)
 		(end 150.71 98.780001)
 		(width 0.2)
@@ -8968,30 +9182,6 @@
 		(layer "B.Cu")
 		(net "SCL")
 		(uuid "feeb0e69-5840-4fa1-85ba-3305ca6571f3")
-	)
-	(segment
-		(start 143.5 95.8)
-		(end 144.9 95.8)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(JP3-B)")
-		(uuid "2b1b6406-169f-48f1-b8a8-841e12adbf4e")
-	)
-	(segment
-		(start 145.2 94.92)
-		(end 145.2 96.1)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(JP3-B)")
-		(uuid "62856a8e-0bab-4feb-87e3-798ec7c2dcc7")
-	)
-	(segment
-		(start 144.9 95.8)
-		(end 145.2 96.1)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(JP3-B)")
-		(uuid "835ad019-da7a-4615-aa4d-ad9ca32e2afc")
 	)
 	(zone
 		(net "GNDquad")

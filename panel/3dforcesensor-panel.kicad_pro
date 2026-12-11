@@ -753,23 +753,11 @@
     "netclass_patterns": [
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U3-NC-Pad8)"
+        "pattern": "Board_0-unconnected-(U5-NC-Pad8)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-SDA"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(JP3-B)"
+        "pattern": "Board_0-unconnected-(U1-INT_B-Pad6)"
       },
       {
         "netclass": "Board_0-Default",
@@ -777,19 +765,7 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-+3.3V"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-GNDquad"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-SCL"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U3-NC-Pad7)"
+        "pattern": "Board_0-unconnected-(U3-NC-Pad8)"
       },
       {
         "netclass": "Board_0-Default",
@@ -797,15 +773,19 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U4-INT_B-Pad6)"
+        "pattern": "Board_0-ADDR_SEL"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-ADDR_A"
+        "pattern": "Board_0-unconnected-(U2-NC-Pad8)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U5-NC-Pad7)"
+        "pattern": "Board_0-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U3-NC-Pad7)"
       },
       {
         "netclass": "Board_0-Default",
@@ -813,7 +793,63 @@
       },
       {
         "netclass": "Board_0-Default",
+        "pattern": "Board_0-SCL"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-SCLquad"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-SDAquad"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-ADDR_B"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_0-Default",
         "pattern": "Board_0-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-SDA"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-3v3"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-GNDquad"
       },
       {
         "netclass": "Board_0-Default",
@@ -825,23 +861,7 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_0-Default",
         "pattern": "Board_0-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U1-NC-Pad8)"
       },
       {
         "netclass": "Board_0-Default",
@@ -849,7 +869,23 @@
       },
       {
         "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_0-Default",
         "pattern": "Board_0-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-ADDR_A"
+      },
+      {
+        "netclass": "Board_0-Default",
+        "pattern": "Board_0-unconnected-(U1-NC-Pad8)"
       },
       {
         "netclass": "Board_0-Default",
@@ -857,51 +893,15 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-ADDR_B"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-SCLquad"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_0-Default",
         "pattern": "Board_0-GND"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U3-INT_B-Pad6)"
+        "pattern": "Board_0-unconnected-(U3-MISO-Pad5)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-3v3"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_0-Default",
-        "pattern": "Board_0-unconnected-(U5-NC-Pad8)"
+        "pattern": "Board_0-+3.3V"
       },
       {
         "netclass": "Board_0-Default",
@@ -909,51 +909,11 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-SDAquad"
+        "pattern": "Board_0-unconnected-(U2-INT_B-Pad6)"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-SCLquad"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-ADDR_A"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-+3.3V"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-SDAquad"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-SCL"
+        "pattern": "Board_1-unconnected-(U3-NC-Pad9)"
       },
       {
         "netclass": "Board_1-Default",
@@ -961,67 +921,7 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-GNDquad"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-SDA"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-ADDR_C"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U5-NC-Pad8)"
+        "pattern": "Board_1-ADDR_B"
       },
       {
         "netclass": "Board_1-Default",
@@ -1029,7 +929,103 @@
       },
       {
         "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-SCLquad"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-GND"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-SDAquad"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-ADDR_C"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-ADDR_A"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-SDA"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_1-Default",
         "pattern": "Board_1-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-GNDquad"
       },
       {
         "netclass": "Board_1-Default",
@@ -1041,27 +1037,19 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U2-NC-Pad7)"
+        "pattern": "Board_1-SCL"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U4-NC-Pad7)"
+        "pattern": "Board_1-unconnected-(U3-INT_B-Pad6)"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-GND"
+        "pattern": "Board_1-unconnected-(U1-INT_B-Pad6)"
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-ADDR_B"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U1-NC-Pad9)"
+        "pattern": "Board_1-Net-(JP3-B)"
       },
       {
         "netclass": "Board_1-Default",
@@ -1069,143 +1057,19 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-unconnected-(U3-NC-Pad9)"
+        "pattern": "Board_1-unconnected-(U2-MISO-Pad5)"
       },
       {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U2-INT_B-Pad6)"
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-+3.3V"
       },
       {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-SDA"
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U5-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-GND"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-+3.3V"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-SCL"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-ADDR_A"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U4-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-SDAquad"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-3v3"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-GNDquad"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-SCLquad"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-ADDR_B"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U2-NC-Pad9)"
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-unconnected-(U2-NC-Pad8)"
       },
       {
         "netclass": "Board_2-Default",
@@ -1213,15 +1077,27 @@
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U1-NC-Pad7)"
+        "pattern": "Board_2-unconnected-(U1-NC-Pad9)"
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-ADDR_SEL"
+        "pattern": "Board_2-3v3"
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-unconnected-(U5-NC-Pad9)"
+        "pattern": "Board_2-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-SDA"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-Net-(JP2-B)"
       },
       {
         "netclass": "Board_2-Default",
@@ -1229,99 +1105,131 @@
       },
       {
         "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-+3.3V"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-ADDR_B"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-GNDquad"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_2-Default",
         "pattern": "Board_2-unconnected-(U4-NC-Pad7)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U1-NC-Pad7)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U5-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U1-NC-Pad8)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U4-MISO-Pad5)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U4-INT_B-Pad6)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U3-NC-Pad7)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U5-NC-Pad7)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U3-MISO-Pad5)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U4-NC-Pad7)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-ADDR_A"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U2-INT_B-Pad6)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U1-MISO-Pad5)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U2-NC-Pad8)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U5-MISO-Pad5)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U5-INT_B-Pad6)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-GND"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-SCL"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U1-NC-Pad8)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U2-NC-Pad7)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-SCL"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-GNDquad"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-Net-(JP3-B)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-SDAquad"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-SCLquad"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U1-INT_B-Pad6)"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U1-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-ADDR_SEL"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-unconnected-(U3-NC-Pad9)"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-+3.3V"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-ADDR_B"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-ADDR_A"
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-SDAquad"
       },
       {
         "netclass": "Board_3-Default",
@@ -1329,31 +1237,7 @@
       },
       {
         "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-SDA"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-SCLquad"
+        "pattern": "Board_3-unconnected-(U5-NC-Pad7)"
       },
       {
         "netclass": "Board_3-Default",
@@ -1361,23 +1245,19 @@
       },
       {
         "netclass": "Board_3-Default",
-        "pattern": "Board_3-ADDR_C"
+        "pattern": "Board_3-Net-(JP3-B)"
       },
       {
         "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U3-INT_B-Pad6)"
+        "pattern": "Board_3-GNDquad"
       },
       {
         "netclass": "Board_3-Default",
-        "pattern": "Board_3-3v3"
+        "pattern": "Board_3-unconnected-(U1-NC-Pad8)"
       },
       {
         "netclass": "Board_3-Default",
-        "pattern": "Board_3-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-GND"
+        "pattern": "Board_3-unconnected-(U1-INT_B-Pad6)"
       },
       {
         "netclass": "Board_3-Default",
@@ -1385,11 +1265,143 @@
       },
       {
         "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-ADDR_B"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-SCLquad"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-ADDR_A"
+      },
+      {
+        "netclass": "Board_3-Default",
         "pattern": "Board_3-unconnected-(U2-NC-Pad9)"
       },
       {
         "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-3v3"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-SDAquad"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-SDA"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-SCL"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-+3.3V"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-ADDR_C"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_3-Default",
         "pattern": "Board_3-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-GND"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U5-NC-Pad8)"
       },
       {
         "netclass": "Board_4-Default",
@@ -1397,43 +1409,11 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U1-NC-Pad9)"
+        "pattern": "Board_4-unconnected-(U3-NC-Pad9)"
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-ADDR_B"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-ADDR_A"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-3v3"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U1-NC-Pad7)"
+        "pattern": "Board_4-unconnected-(U5-MISO-Pad5)"
       },
       {
         "netclass": "Board_4-Default",
@@ -1441,19 +1421,19 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U2-NC-Pad7)"
+        "pattern": "Board_4-SDA"
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-GND"
+        "pattern": "Board_4-unconnected-(U4-MISO-Pad5)"
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U3-NC-Pad9)"
+        "pattern": "Board_4-ADDR_A"
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-SDAquad"
+        "pattern": "Board_4-unconnected-(U5-NC-Pad7)"
       },
       {
         "netclass": "Board_4-Default",
@@ -1461,7 +1441,43 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U2-MISO-Pad5)"
+        "pattern": "Board_4-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-+3.3V"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U2-NC-Pad7)"
       },
       {
         "netclass": "Board_4-Default",
@@ -1473,58 +1489,6 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U4-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-ADDR_C"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-+3.3V"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_4-Default",
         "pattern": "Board_4-GNDquad"
       },
       {
@@ -1533,11 +1497,35 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U3-NC-Pad8)"
+        "pattern": "Board_4-unconnected-(U5-NC-Pad9)"
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-unconnected-(U4-MISO-Pad5)"
+        "pattern": "Board_4-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-ADDR_C"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-GND"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-ADDR_B"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U4-INT_B-Pad6)"
       },
       {
         "netclass": "Board_4-Default",
@@ -1545,23 +1533,23 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-SDA"
+        "pattern": "Board_4-unconnected-(U1-INT_B-Pad6)"
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-Net-(JP2-B)"
+        "pattern": "Board_4-3v3"
       },
       {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-+3.3V"
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-unconnected-(U2-NC-Pad9)"
       },
       {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-Net-(JP1-B)"
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-SDAquad"
       },
       {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-GNDquad"
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-ADDR_SEL"
       },
       {
         "netclass": "Board_5-Default",
@@ -1569,51 +1557,7 @@
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-SDAquad"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-ADDR_A"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-ADDR_C"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-SCL"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-3v3"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-ADDR_B"
+        "pattern": "Board_5-unconnected-(U4-NC-Pad9)"
       },
       {
         "netclass": "Board_5-Default",
@@ -1621,23 +1565,7 @@
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U4-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U3-NC-Pad7)"
+        "pattern": "Board_5-Net-(JP2-B)"
       },
       {
         "netclass": "Board_5-Default",
@@ -1645,15 +1573,39 @@
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-SCLquad"
+        "pattern": "Board_5-ADDR_A"
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U5-NC-Pad7)"
+        "pattern": "Board_5-SCL"
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U3-NC-Pad9)"
+        "pattern": "Board_5-GNDquad"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-3v3"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U1-NC-Pad7)"
       },
       {
         "netclass": "Board_5-Default",
@@ -1661,7 +1613,75 @@
       },
       {
         "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-SDA"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U1-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-SCLquad"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-ADDR_B"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_5-Default",
         "pattern": "Board_5-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-SDAquad"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-GND"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-unconnected-(U2-NC-Pad7)"
       },
       {
         "netclass": "Board_5-Default",
@@ -1673,75 +1693,23 @@
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-GND"
+        "pattern": "Board_5-ADDR_C"
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U3-INT_B-Pad6)"
+        "pattern": "Board_5-unconnected-(U5-NC-Pad7)"
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U3-MISO-Pad5)"
+        "pattern": "Board_5-+3.3V"
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U5-MISO-Pad5)"
+        "pattern": "Board_5-unconnected-(U2-INT_B-Pad6)"
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-SDA"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-ADDR_A"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-SCL"
+        "pattern": "Board_5-Net-(JP1-B)"
       },
       {
         "netclass": "Board_6-Default",
@@ -1749,23 +1717,7 @@
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-ADDR_B"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U4-NC-Pad9)"
+        "pattern": "Board_6-unconnected-(U5-MISO-Pad5)"
       },
       {
         "netclass": "Board_6-Default",
@@ -1773,51 +1725,7 @@
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-3v3"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U2-NC-Pad8)"
+        "pattern": "Board_6-ADDR_A"
       },
       {
         "netclass": "Board_6-Default",
@@ -1825,19 +1733,31 @@
       },
       {
         "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U1-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_6-Default",
         "pattern": "Board_6-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-GND"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U2-NC-Pad7)"
       },
       {
         "netclass": "Board_6-Default",
@@ -1845,11 +1765,39 @@
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-SDAquad"
+        "pattern": "Board_6-SDA"
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-SDA"
+        "pattern": "Board_6-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-SCL"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-ADDR_B"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U2-INT_B-Pad6)"
       },
       {
         "netclass": "Board_6-Default",
@@ -1857,11 +1805,47 @@
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U4-INT_B-Pad6)"
+        "pattern": "Board_6-unconnected-(U1-MISO-Pad5)"
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U4-MISO-Pad5)"
+        "pattern": "Board_6-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-3v3"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U4-NC-Pad9)"
       },
       {
         "netclass": "Board_6-Default",
@@ -1869,15 +1853,23 @@
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-unconnected-(U1-INT_B-Pad6)"
+        "pattern": "Board_6-SDAquad"
       },
       {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-ADDR_A"
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U4-MISO-Pad5)"
       },
       {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-Net-(JP3-B)"
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-GND"
+      },
+      {
+        "netclass": "Board_6-Default",
+        "pattern": "Board_6-unconnected-(U2-NC-Pad7)"
       },
       {
         "netclass": "Board_7-Default",
@@ -1885,103 +1877,7 @@
       },
       {
         "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-SCL"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U4-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-SDAquad"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-GND"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-SDA"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-SCLquad"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-ADDR_C"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-GNDquad"
+        "pattern": "Board_7-unconnected-(U3-MISO-Pad5)"
       },
       {
         "netclass": "Board_7-Default",
@@ -1989,31 +1885,11 @@
       },
       {
         "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U4-NC-Pad8)"
+        "pattern": "Board_7-unconnected-(U5-NC-Pad9)"
       },
       {
         "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-ADDR_B"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-+3.3V"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-unconnected-(U1-NC-Pad9)"
+        "pattern": "Board_7-unconnected-(U5-NC-Pad7)"
       },
       {
         "netclass": "Board_7-Default",
@@ -2021,7 +1897,79 @@
       },
       {
         "netclass": "Board_7-Default",
+        "pattern": "Board_7-SCLquad"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-GNDquad"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-GND"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-ADDR_C"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-SCL"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-SDA"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_7-Default",
         "pattern": "Board_7-3v3"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-+3.3V"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-ADDR_A"
       },
       {
         "netclass": "Board_7-Default",
@@ -2032,32 +1980,56 @@
         "pattern": "Board_7-unconnected-(U5-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U5-MISO-Pad5)"
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U3-NC-Pad8)"
       },
       {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U2-NC-Pad7)"
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U1-NC-Pad7)"
       },
       {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-GND"
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U4-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-SCLquad"
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U1-NC-Pad8)"
       },
       {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U1-NC-Pad9)"
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U4-MISO-Pad5)"
       },
       {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U5-NC-Pad8)"
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U3-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-GNDquad"
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-ADDR_B"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-SDAquad"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U1-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-unconnected-(U2-NC-Pad7)"
       },
       {
         "netclass": "Board_8-Default",
@@ -2065,67 +2037,7 @@
       },
       {
         "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_8-Default",
         "pattern": "Board_8-ADDR_C"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-SDA"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-SDAquad"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U1-NC-Pad7)"
       },
       {
         "netclass": "Board_8-Default",
@@ -2133,47 +2045,11 @@
       },
       {
         "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-SCL"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-+3.3V"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_8-Default",
         "pattern": "Board_8-unconnected-(U4-INT_B-Pad6)"
       },
       {
         "netclass": "Board_8-Default",
-        "pattern": "Board_8-3v3"
+        "pattern": "Board_8-unconnected-(U5-INT_B-Pad6)"
       },
       {
         "netclass": "Board_8-Default",
@@ -2181,7 +2057,23 @@
       },
       {
         "netclass": "Board_8-Default",
-        "pattern": "Board_8-ADDR_B"
+        "pattern": "Board_8-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-GND"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-GNDquad"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-SCL"
       },
       {
         "netclass": "Board_8-Default",
@@ -2189,155 +2081,115 @@
       },
       {
         "netclass": "Board_8-Default",
+        "pattern": "Board_8-+3.3V"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-SCLquad"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-3v3"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-ADDR_B"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-SDAquad"
+      },
+      {
+        "netclass": "Board_8-Default",
         "pattern": "Board_8-unconnected-(U5-NC-Pad9)"
       },
       {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U1-MISO-Pad5)"
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U4-NC-Pad8)"
       },
       {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U4-NC-Pad9)"
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U2-NC-Pad8)"
       },
       {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-SCLquad"
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U1-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-+3.3V"
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-ADDR_SEL"
       },
       {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U3-NC-Pad7)"
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-SDA"
       },
       {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-GNDquad"
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U5-NC-Pad8)"
       },
       {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-ADDR_C"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-ADDR_B"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-3v3"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-SDAquad"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-GND"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-SDA"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U4-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-ADDR_A"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-ADDR_SEL"
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-unconnected-(U2-INT_B-Pad6)"
       },
       {
         "netclass": "Board_9-Default",
@@ -2345,31 +2197,159 @@
       },
       {
         "netclass": "Board_9-Default",
+        "pattern": "Board_9-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-GND"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-ADDR_C"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-SDAquad"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_9-Default",
         "pattern": "Board_9-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-ADDR_B"
       },
       {
         "netclass": "Board_9-Default",
         "pattern": "Board_9-unconnected-(U1-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U5-NC-Pad7)"
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U2-MISO-Pad5)"
       },
       {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U3-NC-Pad9)"
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-ADDR_SEL"
       },
       {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U2-INT_B-Pad6)"
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U1-MISO-Pad5)"
       },
       {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U1-NC-Pad9)"
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U5-NC-Pad7)"
       },
       {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-SCL"
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-SCLquad"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-ADDR_A"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-GNDquad"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-3v3"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-SDA"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-+3.3V"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-unconnected-(U3-INT_B-Pad6)"
       },
       {
         "netclass": "Board_10-Default",
@@ -2377,59 +2357,7 @@
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-SDA"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-GNDquad"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-3v3"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-ADDR_B"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-ADDR_A"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-SCLquad"
+        "pattern": "Board_10-Net-(JP1-B)"
       },
       {
         "netclass": "Board_10-Default",
@@ -2437,7 +2365,7 @@
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U3-NC-Pad7)"
+        "pattern": "Board_10-unconnected-(U4-INT_B-Pad6)"
       },
       {
         "netclass": "Board_10-Default",
@@ -2445,7 +2373,11 @@
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U4-MISO-Pad5)"
+        "pattern": "Board_10-SDAquad"
+      },
+      {
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U5-NC-Pad7)"
       },
       {
         "netclass": "Board_10-Default",
@@ -2453,23 +2385,19 @@
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U5-MISO-Pad5)"
+        "pattern": "Board_10-+3.3V"
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-GND"
+        "pattern": "Board_10-unconnected-(U1-MISO-Pad5)"
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U2-NC-Pad7)"
+        "pattern": "Board_10-unconnected-(U3-NC-Pad9)"
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-SDAquad"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U1-NC-Pad8)"
+        "pattern": "Board_10-SDA"
       },
       {
         "netclass": "Board_10-Default",
@@ -2477,19 +2405,15 @@
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-Net-(JP1-B)"
+        "pattern": "Board_10-unconnected-(U5-NC-Pad8)"
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U5-INT_B-Pad6)"
+        "pattern": "Board_10-Net-(JP3-B)"
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-ADDR_C"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-ADDR_SEL"
+        "pattern": "Board_10-ADDR_B"
       },
       {
         "netclass": "Board_10-Default",
@@ -2497,119 +2421,95 @@
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U5-NC-Pad8)"
+        "pattern": "Board_10-unconnected-(U1-INT_B-Pad6)"
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-unconnected-(U4-INT_B-Pad6)"
+        "pattern": "Board_10-unconnected-(U5-INT_B-Pad6)"
       },
       {
         "netclass": "Board_10-Default",
-        "pattern": "Board_10-+3.3V"
+        "pattern": "Board_10-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-3v3"
+      },
+      {
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-GND"
       },
       {
         "netclass": "Board_10-Default",
         "pattern": "Board_10-unconnected-(U4-NC-Pad7)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U2-NC-Pad9)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U1-NC-Pad7)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-ADDR_SEL"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-ADDR_C"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U1-MISO-Pad5)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-ADDR_A"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U4-INT_B-Pad6)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U4-MISO-Pad5)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-+3.3V"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U4-NC-Pad9)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U5-INT_B-Pad6)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-SCLquad"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U4-NC-Pad9)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U2-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U3-INT_B-Pad6)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U3-MISO-Pad5)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U1-NC-Pad9)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U1-NC-Pad8)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U2-NC-Pad7)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-GNDquad"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-SCLquad"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U2-NC-Pad7)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U1-NC-Pad8)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-unconnected-(U1-NC-Pad9)"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U4-NC-Pad7)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-ADDR_SEL"
       },
       {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-ADDR_B"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U5-NC-Pad7)"
+        "netclass": "Board_10-Default",
+        "pattern": "Board_10-SCL"
       },
       {
         "netclass": "Board_11-Default",
@@ -2617,23 +2517,7 @@
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-SDAquad"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-SDA"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-ADDR_C"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U3-MISO-Pad5)"
+        "pattern": "Board_11-SCLquad"
       },
       {
         "netclass": "Board_11-Default",
@@ -2641,7 +2525,47 @@
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U2-INT_B-Pad6)"
+        "pattern": "Board_11-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-ADDR_B"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U1-NC-Pad8)"
       },
       {
         "netclass": "Board_11-Default",
@@ -2649,19 +2573,27 @@
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-unconnected-(U4-NC-Pad8)"
+        "pattern": "Board_11-unconnected-(U4-MISO-Pad5)"
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-Net-(JP2-B)"
+        "pattern": "Board_11-GNDquad"
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-3v3"
+        "pattern": "Board_11-ADDR_C"
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-ADDR_A"
+        "pattern": "Board_11-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U2-MISO-Pad5)"
       },
       {
         "netclass": "Board_11-Default",
@@ -2669,43 +2601,75 @@
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-GNDquad"
+        "pattern": "Board_11-3v3"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U4-INT_B-Pad6)"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U3-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-SDA"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-SDAquad"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U2-NC-Pad8)"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U1-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-SCL"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-ADDR_SEL"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U1-NC-Pad7)"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U1-NC-Pad7)"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-Net-(JP2-B)"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U3-MISO-Pad5)"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U1-NC-Pad8)"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U4-NC-Pad7)"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U2-MISO-Pad5)"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U4-NC-Pad8)"
       },
       {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U1-MISO-Pad5)"
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-+3.3V"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-ADDR_A"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-SDA"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-unconnected-(U5-NC-Pad8)"
       },
       {
         "netclass": "Board_12-Default",
@@ -2713,99 +2677,11 @@
       },
       {
         "netclass": "Board_12-Default",
-        "pattern": "Board_12-+3.3V"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-GND"
+        "pattern": "Board_12-unconnected-(U1-NC-Pad7)"
       },
       {
         "netclass": "Board_12-Default",
         "pattern": "Board_12-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-ADDR_A"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-GNDquad"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-3v3"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-SDAquad"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-ADDR_B"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_12-Default",
-        "pattern": "Board_12-unconnected-(U5-NC-Pad8)"
       },
       {
         "netclass": "Board_12-Default",
@@ -2817,7 +2693,75 @@
       },
       {
         "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-GND"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-SDA"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-GNDquad"
+      },
+      {
+        "netclass": "Board_12-Default",
         "pattern": "Board_12-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-3v3"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-SDAquad"
       },
       {
         "netclass": "Board_12-Default",
@@ -2825,47 +2769,75 @@
       },
       {
         "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-SCL"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-+3.3V"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_12-Default",
         "pattern": "Board_12-SCLquad"
       },
       {
         "netclass": "Board_12-Default",
-        "pattern": "Board_12-Net-(JP3-B)"
+        "pattern": "Board_12-ADDR_B"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-ADDR_A"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-unconnected-(U1-NC-Pad8)"
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U4-INT_B-Pad6)"
+        "pattern": "Board_13-ADDR_SEL"
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-ADDR_B"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-GNDquad"
+        "pattern": "Board_13-unconnected-(U4-MISO-Pad5)"
       },
       {
         "netclass": "Board_13-Default",
@@ -2881,19 +2853,7 @@
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-ADDR_C"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-SDA"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U1-NC-Pad8)"
+        "pattern": "Board_13-unconnected-(U4-NC-Pad7)"
       },
       {
         "netclass": "Board_13-Default",
@@ -2901,43 +2861,19 @@
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U2-INT_B-Pad6)"
+        "pattern": "Board_13-unconnected-(U4-INT_B-Pad6)"
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U2-MISO-Pad5)"
+        "pattern": "Board_13-Net-(JP3-B)"
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-ADDR_A"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-3v3"
+        "pattern": "Board_13-SDAquad"
       },
       {
         "netclass": "Board_13-Default",
         "pattern": "Board_13-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-SCLquad"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-GND"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U4-NC-Pad7)"
       },
       {
         "netclass": "Board_13-Default",
@@ -2949,31 +2885,7 @@
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-SCL"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-SDAquad"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-+3.3V"
+        "pattern": "Board_13-unconnected-(U1-INT_B-Pad6)"
       },
       {
         "netclass": "Board_13-Default",
@@ -2981,59 +2893,103 @@
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-unconnected-(U2-NC-Pad8)"
+        "pattern": "Board_13-unconnected-(U1-NC-Pad7)"
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-ADDR_SEL"
+        "pattern": "Board_13-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-3v3"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-+3.3V"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-ADDR_B"
       },
       {
         "netclass": "Board_13-Default",
         "pattern": "Board_13-unconnected-(U3-NC-Pad7)"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U4-NC-Pad8)"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U5-MISO-Pad5)"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U4-MISO-Pad5)"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U2-NC-Pad7)"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-SDA"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-GND"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U2-NC-Pad8)"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-SDA"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-3v3"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U2-NC-Pad8)"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U5-NC-Pad7)"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-ADDR_A"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U4-NC-Pad9)"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-GNDquad"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U5-INT_B-Pad6)"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U1-NC-Pad8)"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-ADDR_C"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U5-NC-Pad9)"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U2-NC-Pad9)"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-ADDR_C"
       },
       {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U3-NC-Pad9)"
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-SCL"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-SCLquad"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-unconnected-(U5-NC-Pad7)"
       },
       {
         "netclass": "Board_14-Default",
@@ -3041,7 +2997,23 @@
       },
       {
         "netclass": "Board_14-Default",
-        "pattern": "Board_14-GND"
+        "pattern": "Board_14-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-ADDR_B"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-3v3"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-ADDR_SEL"
       },
       {
         "netclass": "Board_14-Default",
@@ -3049,19 +3021,7 @@
       },
       {
         "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U4-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-+3.3V"
+        "pattern": "Board_14-ADDR_C"
       },
       {
         "netclass": "Board_14-Default",
@@ -3073,43 +3033,15 @@
       },
       {
         "netclass": "Board_14-Default",
-        "pattern": "Board_14-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-SDAquad"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-ADDR_B"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_14-Default",
         "pattern": "Board_14-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-+3.3V"
       },
       {
         "netclass": "Board_14-Default",
@@ -3117,11 +3049,47 @@
       },
       {
         "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_14-Default",
         "pattern": "Board_14-SCL"
       },
       {
         "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-GND"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_14-Default",
         "pattern": "Board_14-GNDquad"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-SDAquad"
       },
       {
         "netclass": "Board_14-Default",
@@ -3133,15 +3101,7 @@
       },
       {
         "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-unconnected-(U5-MISO-Pad5)"
+        "pattern": "Board_14-Net-(JP3-B)"
       },
       {
         "netclass": "Board_14-Default",
@@ -3149,15 +3109,51 @@
       },
       {
         "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_14-Default",
         "pattern": "Board_14-unconnected-(U1-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U1-MISO-Pad5)"
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-SDA"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-unconnected-(U2-NC-Pad9)"
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-SCLquad"
+        "pattern": "Board_15-SCL"
       },
       {
         "netclass": "Board_15-Default",
@@ -3165,31 +3161,43 @@
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-ADDR_B"
-      },
-      {
-        "netclass": "Board_15-Default",
         "pattern": "Board_15-ADDR_A"
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-Net-(JP2-B)"
+        "pattern": "Board_15-unconnected-(U5-INT_B-Pad6)"
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U2-MISO-Pad5)"
+        "pattern": "Board_15-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U1-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-GND"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U1-NC-Pad9)"
       },
       {
         "netclass": "Board_15-Default",
@@ -3201,99 +3209,7 @@
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-SDAquad"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-GND"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-GNDquad"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-SCL"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_15-Default",
         "pattern": "Board_15-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-3v3"
-      },
-      {
-        "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U2-NC-Pad8)"
       },
       {
         "netclass": "Board_15-Default",
@@ -3301,67 +3217,99 @@
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U3-NC-Pad9)"
+        "pattern": "Board_15-SDAquad"
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-unconnected-(U4-INT_B-Pad6)"
+        "pattern": "Board_15-3v3"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-SCLquad"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-ADDR_B"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-GNDquad"
       },
       {
         "netclass": "Board_15-Default",
         "pattern": "Board_15-ADDR_C"
       },
       {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-3v3"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-GND"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-ADDR_B"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-Net-(JP3-B)"
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-unconnected-(U1-MISO-Pad5)"
       },
       {
         "netclass": "Board_16-Default",
@@ -3369,63 +3317,15 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-SCLquad"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-SCL"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-SDA"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-GNDquad"
-      },
-      {
-        "netclass": "Board_16-Default",
         "pattern": "Board_16-+3.3V"
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U1-MISO-Pad5)"
+        "pattern": "Board_16-ADDR_B"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U1-NC-Pad7)"
       },
       {
         "netclass": "Board_16-Default",
@@ -3433,11 +3333,39 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U1-NC-Pad8)"
+        "pattern": "Board_16-unconnected-(U3-NC-Pad7)"
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U2-MISO-Pad5)"
+        "pattern": "Board_16-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-SCLquad"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-GNDquad"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U5-NC-Pad8)"
       },
       {
         "netclass": "Board_16-Default",
@@ -3445,7 +3373,31 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U2-INT_B-Pad6)"
+        "pattern": "Board_16-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-3v3"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-SDA"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U5-MISO-Pad5)"
       },
       {
         "netclass": "Board_16-Default",
@@ -3453,15 +3405,7 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-SDAquad"
-      },
-      {
-        "netclass": "Board_16-Default",
-        "pattern": "Board_16-ADDR_A"
+        "pattern": "Board_16-unconnected-(U1-INT_B-Pad6)"
       },
       {
         "netclass": "Board_16-Default",
@@ -3469,51 +3413,63 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-unconnected-(U4-NC-Pad8)"
+        "pattern": "Board_16-unconnected-(U1-NC-Pad8)"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U3-NC-Pad7)"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U3-NC-Pad8)"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U1-NC-Pad8)"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-Net-(JP3-B)"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U4-INT_B-Pad6)"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-ADDR_A"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U4-MISO-Pad5)"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-GND"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-ADDR_C"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U5-NC-Pad7)"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U1-MISO-Pad5)"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-Net-(JP1-B)"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-SCLquad"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U1-MISO-Pad5)"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-Net-(JP3-B)"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-ADDR_SEL"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-SDA"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U2-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-Net-(JP1-B)"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-SDAquad"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-+3.3V"
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-SCL"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_16-Default",
+        "pattern": "Board_16-unconnected-(U4-NC-Pad7)"
       },
       {
         "netclass": "Board_17-Default",
@@ -3521,11 +3477,19 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U3-NC-Pad9)"
+        "pattern": "Board_17-ADDR_C"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U5-NC-Pad8)"
+        "pattern": "Board_17-3v3"
+      },
+      {
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-Net-(JP1-B)"
       },
       {
         "netclass": "Board_17-Default",
@@ -3533,19 +3497,27 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U5-NC-Pad9)"
+        "pattern": "Board_17-unconnected-(U4-NC-Pad7)"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U1-NC-Pad7)"
+        "pattern": "Board_17-unconnected-(U3-MISO-Pad5)"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U2-NC-Pad9)"
+        "pattern": "Board_17-SCLquad"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U2-NC-Pad8)"
+        "pattern": "Board_17-+3.3V"
+      },
+      {
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-SDAquad"
       },
       {
         "netclass": "Board_17-Default",
@@ -3557,23 +3529,7 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-3v3"
-      },
-      {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-GND"
+        "pattern": "Board_17-unconnected-(U2-NC-Pad9)"
       },
       {
         "netclass": "Board_17-Default",
@@ -3581,31 +3537,23 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-SDAquad"
-      },
-      {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-GNDquad"
-      },
-      {
-        "netclass": "Board_17-Default",
         "pattern": "Board_17-ADDR_B"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U3-INT_B-Pad6)"
+        "pattern": "Board_17-SCL"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-Net-(JP2-B)"
+        "pattern": "Board_17-unconnected-(U4-MISO-Pad5)"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U3-MISO-Pad5)"
+        "pattern": "Board_17-unconnected-(U2-NC-Pad7)"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U4-NC-Pad7)"
+        "pattern": "Board_17-unconnected-(U2-NC-Pad8)"
       },
       {
         "netclass": "Board_17-Default",
@@ -3613,7 +3561,11 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U5-INT_B-Pad6)"
+        "pattern": "Board_17-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U1-MISO-Pad5)"
       },
       {
         "netclass": "Board_17-Default",
@@ -3625,139 +3577,59 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-unconnected-(U2-NC-Pad7)"
+        "pattern": "Board_17-unconnected-(U3-NC-Pad7)"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-SCL"
+        "pattern": "Board_17-unconnected-(U3-NC-Pad9)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-GNDquad"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-GND"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U1-NC-Pad7)"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-Net-(JP3-B)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-ADDR_B"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U5-NC-Pad9)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U2-NC-Pad9)"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U2-MISO-Pad5)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-SDA"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U1-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U5-NC-Pad9)"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-GNDquad"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U1-MISO-Pad5)"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U5-NC-Pad8)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-Net-(JP3-B)"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-Net-(JP2-B)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-ADDR_C"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-SDA"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U3-NC-Pad7)"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U5-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U2-INT_B-Pad6)"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U4-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-ADDR_A"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-SCL"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-SDAquad"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-+3.3V"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-3v3"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-GND"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-SCLquad"
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-unconnected-(U4-NC-Pad8)"
       },
       {
         "netclass": "Board_18-Default",
@@ -3765,11 +3637,7 @@
       },
       {
         "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U4-INT_B-Pad6)"
+        "pattern": "Board_18-unconnected-(U2-NC-Pad8)"
       },
       {
         "netclass": "Board_18-Default",
@@ -3777,11 +3645,79 @@
       },
       {
         "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U2-NC-Pad8)"
+        "pattern": "Board_18-unconnected-(U4-NC-Pad7)"
       },
       {
         "netclass": "Board_18-Default",
-        "pattern": "Board_18-unconnected-(U5-MISO-Pad5)"
+        "pattern": "Board_18-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-+3.3V"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-ADDR_B"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-SCL"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-ADDR_C"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-ADDR_A"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U5-INT_B-Pad6)"
       },
       {
         "netclass": "Board_18-Default",
@@ -3789,39 +3725,71 @@
       },
       {
         "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_18-Default",
         "pattern": "Board_18-unconnected-(U1-NC-Pad9)"
       },
       {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-Net-(JP2-B)"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-3v3"
       },
       {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U2-MISO-Pad5)"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U2-NC-Pad9)"
       },
       {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-Net-(JP3-B)"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-SCLquad"
       },
       {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U3-NC-Pad8)"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U2-NC-Pad7)"
       },
       {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-ADDR_SEL"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U5-MISO-Pad5)"
       },
       {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U2-NC-Pad7)"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U2-MISO-Pad5)"
       },
       {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U5-NC-Pad7)"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U1-NC-Pad8)"
       },
       {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-GND"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-SDA"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-SDAquad"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-GNDquad"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-GND"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-unconnected-(U4-MISO-Pad5)"
       },
       {
         "netclass": "Board_19-Default",
@@ -3829,27 +3797,15 @@
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-SCLquad"
+        "pattern": "Board_19-unconnected-(U4-MISO-Pad5)"
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U4-INT_B-Pad6)"
+        "pattern": "Board_19-ADDR_SEL"
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-ADDR_C"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U3-INT_B-Pad6)"
+        "pattern": "Board_19-ADDR_B"
       },
       {
         "netclass": "Board_19-Default",
@@ -3857,19 +3813,7 @@
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-3v3"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U4-NC-Pad8)"
+        "pattern": "Board_19-unconnected-(U1-MISO-Pad5)"
       },
       {
         "netclass": "Board_19-Default",
@@ -3877,55 +3821,23 @@
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-SCL"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_19-Default",
         "pattern": "Board_19-unconnected-(U4-NC-Pad7)"
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-SDA"
+        "pattern": "Board_19-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U2-NC-Pad8)"
       },
       {
         "netclass": "Board_19-Default",
@@ -3933,11 +3845,43 @@
       },
       {
         "netclass": "Board_19-Default",
+        "pattern": "Board_19-3v3"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-GND"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_19-Default",
         "pattern": "Board_19-+3.3V"
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-ADDR_A"
+        "pattern": "Board_19-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U1-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-SCL"
       },
       {
         "netclass": "Board_19-Default",
@@ -3945,19 +3889,87 @@
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-unconnected-(U2-NC-Pad9)"
+        "pattern": "Board_19-unconnected-(U4-NC-Pad8)"
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-ADDR_B"
+        "pattern": "Board_19-SCLquad"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-SDA"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-ADDR_C"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-ADDR_A"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-unconnected-(U2-NC-Pad9)"
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U4-MISO-Pad5)"
+        "pattern": "Board_20-unconnected-(U3-INT_B-Pad6)"
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-ADDR_C"
+        "pattern": "Board_20-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U1-INT_B-Pad6)"
       },
       {
         "netclass": "Board_20-Default",
@@ -3965,7 +3977,103 @@
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U2-NC-Pad9)"
+        "pattern": "Board_20-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-3v3"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-ADDR_C"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-SCLquad"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-+3.3V"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-GNDquad"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-SDA"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-ADDR_A"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-ADDR_B"
       },
       {
         "netclass": "Board_20-Default",
@@ -3977,103 +4085,7 @@
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_20-Default",
         "pattern": "Board_20-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-+3.3V"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-ADDR_A"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-SCLquad"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-ADDR_B"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-GNDquad"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-GND"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-SDA"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U4-NC-Pad9)"
       },
       {
         "netclass": "Board_20-Default",
@@ -4081,7 +4093,7 @@
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U4-NC-Pad7)"
+        "pattern": "Board_20-SCL"
       },
       {
         "netclass": "Board_20-Default",
@@ -4089,39 +4101,15 @@
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-SCL"
+        "pattern": "Board_20-GND"
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-unconnected-(U3-INT_B-Pad6)"
+        "pattern": "Board_20-Net-(JP2-B)"
       },
       {
         "netclass": "Board_20-Default",
         "pattern": "Board_20-unconnected-(U4-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-3v3"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-SCLquad"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U3-MISO-Pad5)"
       },
       {
         "netclass": "Board_21-Default",
@@ -4129,27 +4117,7 @@
       },
       {
         "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-+3.3V"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U5-NC-Pad7)"
+        "pattern": "Board_21-unconnected-(U5-MISO-Pad5)"
       },
       {
         "netclass": "Board_21-Default",
@@ -4157,23 +4125,7 @@
       },
       {
         "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-GND"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-ADDR_B"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U1-NC-Pad8)"
+        "pattern": "Board_21-Net-(JP1-B)"
       },
       {
         "netclass": "Board_21-Default",
@@ -4181,71 +4133,7 @@
       },
       {
         "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-3v3"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-SCL"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_21-Default",
         "pattern": "Board_21-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-SDA"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-ADDR_C"
       },
       {
         "netclass": "Board_21-Default",
@@ -4253,11 +4141,99 @@
       },
       {
         "netclass": "Board_21-Default",
-        "pattern": "Board_21-unconnected-(U5-MISO-Pad5)"
+        "pattern": "Board_21-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-GNDquad"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-ADDR_B"
       },
       {
         "netclass": "Board_21-Default",
         "pattern": "Board_21-SDAquad"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-SCL"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-+3.3V"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-ADDR_C"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-SCLquad"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-SDA"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U1-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-3v3"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U1-NC-Pad8)"
       },
       {
         "netclass": "Board_21-Default",
@@ -4269,159 +4245,31 @@
       },
       {
         "netclass": "Board_21-Default",
-        "pattern": "Board_21-GNDquad"
+        "pattern": "Board_21-unconnected-(U5-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U3-MISO-Pad5)"
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U1-MISO-Pad5)"
       },
       {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U4-NC-Pad7)"
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U4-MISO-Pad5)"
       },
       {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U5-MISO-Pad5)"
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U3-INT_B-Pad6)"
       },
       {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U2-MISO-Pad5)"
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U3-MISO-Pad5)"
       },
       {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U2-NC-Pad9)"
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-GND"
       },
       {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-ADDR_SEL"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U1-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-ADDR_A"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-Net-(JP1-B)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U1-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U4-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-GNDquad"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-3v3"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-+3.3V"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-SDA"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U2-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U3-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-SDAquad"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-ADDR_B"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-GND"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-SCL"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-SCLquad"
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-unconnected-(U2-INT_B-Pad6)"
       },
       {
         "netclass": "Board_22-Default",
@@ -4429,35 +4277,163 @@
       },
       {
         "netclass": "Board_22-Default",
+        "pattern": "Board_22-ADDR_A"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-Net-(JP2-B)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-SCL"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-SDAquad"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-GNDquad"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-SDA"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U1-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_22-Default",
         "pattern": "Board_22-unconnected-(U1-NC-Pad9)"
       },
       {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-ADDR_SEL"
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U1-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U3-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-Net-(JP1-B)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-3v3"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-GND"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-+3.3V"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U1-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-SCLquad"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U4-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-ADDR_B"
       },
       {
         "netclass": "Board_23-Default",
-        "pattern": "Board_23-SCL"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U2-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U3-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-SCLquad"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U1-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U3-NC-Pad7)"
+        "pattern": "Board_23-unconnected-(U4-INT_B-Pad6)"
       },
       {
         "netclass": "Board_23-Default",
@@ -4465,87 +4441,7 @@
       },
       {
         "netclass": "Board_23-Default",
-        "pattern": "Board_23-+3.3V"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-ADDR_C"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U5-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-GNDquad"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U5-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-Net-(JP3-B)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U3-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U4-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U5-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U1-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-SDAquad"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U5-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U4-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U1-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U4-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-Net-(JP2-B)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U2-NC-Pad8)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U3-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U4-NC-Pad7)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U2-INT_B-Pad6)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U1-MISO-Pad5)"
+        "pattern": "Board_23-unconnected-(U1-NC-Pad7)"
       },
       {
         "netclass": "Board_23-Default",
@@ -4553,35 +4449,11 @@
       },
       {
         "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U2-NC-Pad7)"
+        "pattern": "Board_23-unconnected-(U3-NC-Pad8)"
       },
       {
         "netclass": "Board_23-Default",
-        "pattern": "Board_23-SDA"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U3-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U5-NC-Pad9)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U2-MISO-Pad5)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-GND"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-3v3"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U1-NC-Pad7)"
+        "pattern": "Board_23-Net-(JP2-B)"
       },
       {
         "netclass": "Board_23-Default",
@@ -4589,7 +4461,135 @@
       },
       {
         "netclass": "Board_23-Default",
-        "pattern": "Board_23-unconnected-(U4-INT_B-Pad6)"
+        "pattern": "Board_23-unconnected-(U2-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U3-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U5-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-ADDR_SEL"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U4-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-+3.3V"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-3v3"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U1-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-ADDR_C"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U2-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U4-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U5-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U4-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-SCL"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-Net-(JP3-B)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U2-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U5-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U2-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U1-NC-Pad9)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U4-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-GNDquad"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U3-NC-Pad7)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-SDAquad"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-SCLquad"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U1-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U5-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-GND"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U3-MISO-Pad5)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U2-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U3-INT_B-Pad6)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-SDA"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U5-NC-Pad8)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-unconnected-(U1-NC-Pad8)"
       }
     ]
   },
